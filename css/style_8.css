@@ -542,3 +542,39 @@ responsive design
         grid-template-columns:repeat(2,1fr);
     }
 }
+@media(max-width:420px)
+{
+    .logo{
+        font-size: 25px;
+    }
+    .nav-links{
+        gap: 10px;
+    }
+    .nav-links a{
+        font-size: 12px;
+    }
+    .features{
+        grid-template-columns: 1fr;
+    }
+    .category-container,
+    .product-container{
+        grid-template-columns: 1fr;
+    }
+    .category-card img{
+        height: 250px;
+    }
+    .product-card>img{
+        height: 250px;
+    }
+    .newsletter-form{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .newsletter-form input,
+    .newsletter-form button{
+        border-radius: 6px;
+    }
+    .footer-container{
+        grid-template-columns: 1fr;
+    }
+}

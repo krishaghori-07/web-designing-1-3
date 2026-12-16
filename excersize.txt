@@ -65,3 +65,9 @@ css
 -design navbar,hero section,menu cards and footer.
 12.neon text animations
 -use @keyframes,text-shadow and infinite animation.
+-----------------------------------------------------------------------------
+bootstrap
+-----------------------------------------------------------------------------
+1.create a page with h1 to h6 headings using bootstrap.
+2.create 5 paragraphs using bootstrap text colors and alignment.
+3.create 6 boxes using different background colors.

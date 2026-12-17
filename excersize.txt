@@ -71,3 +71,17 @@ bootstrap
 1.create a page with h1 to h6 headings using bootstrap.
 2.create 5 paragraphs using bootstrap text colors and alignment.
 3.create 6 boxes using different background colors.
+4.paragraph styling
+-create 3 pragraphs.
+-Apply text-center,text-startand text-end.
+-change paragraph colors.
+5.bootstrap buttons
+-create 6 buttons:
+1.primary
+2.success
+3.danger.
+4.warning
+5.info
+6.dark
+6.create a webpage using the container and container-fluid.
+7.create 3 columns using col-md-4.

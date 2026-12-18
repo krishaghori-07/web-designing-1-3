@@ -85,3 +85,9 @@ bootstrap
 6.dark
 6.create a webpage using the container and container-fluid.
 7.create 3 columns using col-md-4.
+8.Alert Messages
+-create 6 different alert Messages.
+-display success,error,warning and information messages.
+9.colorful containers
+-create 5 boxes using bootstrap background colors.
+-apply padding and margin.

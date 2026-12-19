@@ -91,3 +91,7 @@ bootstrap
 9.colorful containers
 -create 5 boxes using bootstrap background colors.
 -apply padding and margin.
+10.create a footer with 3 columns.
+-add about us,quick links and contact infromation.
+11.create a crad with header,body and footer.
+-add title and caption

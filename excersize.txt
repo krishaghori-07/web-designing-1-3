@@ -95,3 +95,10 @@ bootstrap
 -add about us,quick links and contact infromation.
 11.create a crad with header,body and footer.
 -add title and caption
+12.create the card group with the card image and also contain the card content.
+-add 6 cards in grop in one row.
+-like this take 3 rows.
+13.image carousel
+-create an image slider with 3 images.
+-add next and previous control.
+-add indicatores.

@@ -102,3 +102,5 @@ bootstrap
 -create an image slider with 3 images.
 -add next and previous control.
 -add indicatores.
+14.take 4 images in one row and take two rows like this and apply image fluid and image thumbnail.
+15.make one image slider which take the carousel-caption and image and apply it the autoslider.(take 6 images in it).
